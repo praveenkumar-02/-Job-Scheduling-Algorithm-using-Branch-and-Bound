@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Cloud Job Scheduler</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <header>
+        <h1>☁️ Cloud Job Scheduler</h1>
+        <p>Branch & Bound vs Greedy vs Dynamic Programming</p>
+    </header>
+
+    <div class="card input-card">
+        <h2>Add Job</h2>
+        <div class="inputs">
+            <input type="number" id="time" placeholder="Processing Time">
+            <input type="number" id="cost" placeholder="Cost">
+            <button onclick="addJob()">+ Add</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>Job List</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>Time</th>
+                    <th>Cost</th>
+                </tr>
+            </thead>
+            <tbody id="jobTable"></tbody>
+        </table>
+    </div>
+
+    <div class="card action">
+        <button class="run" onclick="runAlgorithms()">Run Algorithms</button>
+        <button class="clear" onclick="clearJobs()">Clear</button>
+    </div>
+
+    <div class="card results">
+        <h2>Results</h2>
+        <div class="result-box" id="bb"></div>
+        <div class="result-box" id="gr"></div>
+        <div class="result-box" id="dp"></div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
